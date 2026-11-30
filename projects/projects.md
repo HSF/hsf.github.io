@@ -8,7 +8,6 @@ redirect_from: /projects.html
 This is the list of projects that have become [HSF Affiliated]({{ site.baseurl }}/projects/affiliated.html).
 
 {:.table .table-hover .table-condensed .table-striped}
-<<<<<<< HEAD
 | Name | Description | Affiliation | Review document | Reviewers | Year |
 | --------| ------------- |----------|-----------|-----------|-----------|
 | [Rivet](https://rivet.hepforge.org/) | Monte Carlo analysis and validation toolkit | In progress | | | 2026 |
