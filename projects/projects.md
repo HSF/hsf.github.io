@@ -11,7 +11,7 @@ This is the list of projects that have become [HSF Affiliated]({{ site.baseurl }
 | Name | Description | Affiliation | Review document | Reviewers | Year |
 | --------| ------------- |----------|-----------|-----------|-----------|
 | [Rivet](https://rivet.hepforge.org/) | Monte Carlo analysis and validation toolkit | In progress | | | 2026 |
-| [Phoenix](https://github.com/HSF/phoenix) | On-browser event display | ![Affiliated]({{ site.baseurl }}/images/HSF-logo/HSF-Affiliated.svg | [GDoc][GDoc_phoenix] | Johannes Elmsheuser, Marcin Nowak | 2026 |
+| [Phoenix](https://github.com/HSF/phoenix) | On-browser event display | ![Affiliated]({{ site.baseurl }}/images/HSF-logo/HSF-Affiliated.svg) | [GDoc][GDoc_phoenix] | Johannes Elmsheuser, Marcin Nowak | 2026 |
 | [nopayloaddb](https://github.com/BNLNPPS/nopayloaddb) and [nopayloadclient](https://github.com/BNLNPPS/nopayloadclient) | Conditions Database system | In progress | | | 2025-2026 |
 | [Dirac & DiracX](https://diracgrid.org/) | Distributed computing framework | ![Affiliated]({{ site.baseurl }}/images/HSF-logo/HSF-Affiliated.svg) | [GDoc][GDoc_dirac] | Ruslan Mashinistov | 2025-2026 |
 | [Pythia](https://www.pythia.org) | Monte Carlo event generator | ![Affiliated]({{ site.baseurl }}/images/HSF-logo/HSF-Affiliated.svg) | [GDoc][GDoc_pythia] | Caterina Doglioni, Stefan Roiser | 2026 |
