@@ -11,6 +11,8 @@ a full list of all of the papers connected to the [Community White Paper]({{ sit
 {:.table .table-hover .table-condensed .table-striped}
 | Title           | Purpose     | Download    | Source Link |
 | ------------- | ------------- | ------------ | ----------- |
+| Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation | Community survey and development an AI-assisted coding curriculum | [arXiv](https://arxiv.org/abs/2612.14090) | |
+| Training on Data Analysis Reproducibility via Containerization with Apptainer | HSF Training: Apptainer/containerization module and experience on training events | [arXiv](https://arxiv.org/abs/2604.06244) | [GitHub](https://github.com/hsf-training/hsf-training-singularity-webpage/tree/gh-pages/paper) |
 | The Critical Importance of Software for HEP | European Particle Physics Strategy Update 2025 | [EPJC](https://doi.org/10.1140/epjc/s10052-025-14571-6), [Zenodo](https://doi.org/10.5281/zenodo.15097159) | [LaTeX](https://github.com/HSF/EPPSU-2025-Paper) |
 | PyHEP.dev 2024 Workshop Summary Report | PyHEP.dev 2024 Workshop | [arXiv](https://arxiv.org/abs/2410.02112) | |
 | Analysis Facilities White Paper | Community Analysis Facilities discussions | [arXiv](https://arxiv.org/abs/2404.02100) | [GitHub](https://github.com/HSF/documents/tree/master/HSF-TN/2024-01) |
