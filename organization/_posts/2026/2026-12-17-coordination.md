@@ -21,32 +21,32 @@ Apologies/Contributing: Alexander Moreno
 Status at <https://hepsoftwarefoundation.org/projects/projects.html> -  7 projects affiliated, 2 in progress (Phoenix event display affiliation is newest).
 
 Other potential projects:
--ACTS - being followed up by Caterina (as soon as AI guidelines are ready!)
--Clad
--CVMFS
--DD4hep
--EvtGen
--FastJet
--Gaudi - two reviewers assigned
--Geant4
--HepData
--HepMC3
--HERWIG
--hls4ml - 2 reviewers, review ongoing
--Invenio
--LHCb Conditions DB - 2 reviewers, review in progress
--LHAPDF
--Omnifold - being followed up by Sapta
--MCFM
--Millepede-II
--Needle - 2 reviewers, getting in touch with authors 
--PODIO - followed up by Michel V., an author agreed - to start in new year
--Rivet - 2 reviewers, review ongoing
--Rucio - being followed up (exchange with authors)
--Sherpa
--XRootD
--WHIZARD
--YODA
+- ACTS - being followed up by Caterina (as soon as AI guidelines are ready!)
+- Clad
+- CVMFS
+- DD4hep
+- EvtGen
+- FastJet
+- Gaudi - two reviewers assigned
+- Geant4
+- HepData
+- HepMC3
+- HERWIG
+- hls4ml - 2 reviewers, review ongoing
+- Invenio
+- LHCb Conditions DB - 2 reviewers, review in progress
+- LHAPDF
+- Omnifold - being followed up by Sapta
+- MCFM
+- Millepede-II
+- Needle - 2 reviewers, getting in touch with authors 
+- PODIO - followed up by Michel V., an author agreed - to start in new year
+- Rivet - 2 reviewers, review ongoing
+- Rucio - being followed up (exchange with authors)
+- Sherpa
+- XRootD
+- WHIZARD
+- YODA
 
 - Projects being approached - we need volunteers to contact them.
 - Projects interested - we need volunteers to find reviewers and/or review them.
