@@ -29,33 +29,33 @@ Status at <https://hepsoftwarefoundation.org/projects/projects.html> -  7 projec
 - Phoenix event display affiliation granted this week.
 
 Other potential projects: we have a rather comprehensive list of projects interested or to be approached. The list has been sent to the Advisory Group to receive feedback from the Engaged Communities (experiments and other relevant collaborations/projects):
--ACTS - being followed up by Caterina (as soon as AI guidelines are ready!)
--Clad
--CVMFS
--DD4hep
--EvtGen
--FastJet
--Gaudi - two reviewers assigned
--Geant4
--HepData
--HepMC3
--HERWIG
--hls4ml - 2 reviewers, review ongoing
--Invenio
--LHCb Conditions DB - 2 reviewers, review in progress
--LHAPDF
--Omnifold - being followed up by Sapta
--MCFM
--Millepede-II
--Needle - 2 reviewers, getting in touch with authors
--Phoenix - affiliated and badged on Tuesday! 
--PODIO - being followed up by Michel V.
--Rivet - 2 reviewers, review ongoing
--Rucio - being followed up (exchange with authors)
--Sherpa
--XRootD
--WHIZARD
--YODA
+- ACTS - being followed up by Caterina (as soon as AI guidelines are ready!)
+- Clad
+- CVMFS
+- DD4hep
+- EvtGen
+- FastJet
+- Gaudi - two reviewers assigned
+- Geant4
+- HepData
+- HepMC3
+- HERWIG
+- hls4ml - 2 reviewers, review ongoing
+- Invenio
+- LHCb Conditions DB - 2 reviewers, review in progress
+- LHAPDF
+- Omnifold - being followed up by Sapta
+- MCFM
+- Millepede-II
+- Needle - 2 reviewers, getting in touch with authors
+- Phoenix - affiliated and badged on Tuesday! 
+- PODIO - being followed up by Michel V.
+- Rivet - 2 reviewers, review ongoing
+- Rucio - being followed up (exchange with authors)
+- Sherpa
+- XRootD
+- WHIZARD
+- YODA
 
 - Projects being approached - we need volunteers to contact them.
 - Projects interested - we need volunteers to find reviewers and/or review them.
