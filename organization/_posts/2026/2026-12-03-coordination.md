@@ -99,7 +99,7 @@ Possible topic is government-level (or other) initiatives for resource provision
  
 ## 5/6 Seminars and related events  
 
-### HSF Seminar Series and Compute Accelerator Forum
+### HSF Seminar Series and Compute Accelerator Forum
 
 To plan Pythia + other Generators: Building sustainable software seminar: Possibly Jan/Feb.
 
