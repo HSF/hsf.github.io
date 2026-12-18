@@ -95,7 +95,7 @@ Do we host another forum discussion in Dec/Jan?
 
 Possible topic is government-level (or other) initiatives for resource provisions for scientific research with AI - e.g. Helmholtz AI (Graeme involved).
 
-- Opportunites came up here and there during workshop but there was no structured discussion.
+- Opportunities came up here and there during workshop but there was no structured discussion.
 - This would be a good opportunity to invite CERN again and hear about future plans as well since the RCS AI strategy has been approved/finalised by now. 
  
 ## 5/6 Seminars and related events  
