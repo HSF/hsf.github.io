@@ -143,7 +143,7 @@ Discussions:
 
 ### PyHEP
 
-- Pereparations underway for PyHEP Users 2027
+- Preparations underway for the PyHEP Users 2027 workshop
   - Week of May 17
   - Indico TBA 
 
