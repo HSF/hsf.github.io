@@ -51,8 +51,6 @@ Other potential projects:
 - Projects being approached - we need volunteers to contact them.
 - Projects interested - we need volunteers to find reviewers and/or review them.
 
-The list has been sent to the Advisory Group to receive feedback from the Engaged Communities (experiments and other relevant collaborations/projects):
-
 So kindly let the SG if you are willing to help ... and you may well receive an invitation email otherwise ... ;-)
 
 Do not hesitate to discuss around you to identify relevant projects/libraries that could engage with the affiliation programme. AA conveners are in an excellent position to help us identify which projects to prioritise to join the affiliation programme.
@@ -71,7 +69,7 @@ Next steps:
 - How to distribute from there? Agreed to distribute first to the SG and the Activity Area conveners, also to the Advisory Group and eventually to the HSF Forum, so that the community is reached broadly. We will also discuss the document with CERN management and colleagues involved with the CERN AI strategy.
 
 Discussions:
-- Worth checking out: https://academy.greensoftware.foundation/course/green-ai-prompting-for-self-and-agents
+- <Worth checking out: https://academy.greensoftware.foundation/course/green-ai-prompting-for-self-and-agents>
 
  
 ### HSF Seminar Series and Compute Accelerator Forum
@@ -101,7 +99,7 @@ Candidates for the agenda:
 ### HSF conveners 2027
 
 Call has been sent out to the HSF Forum and the Advisory Group. Do not hesitate to (self-)nominate!
-We will be discussion 2027 plans in due time in an onboarding meeting in the new year, as explained in the call email.
+We will be discussing 2027 plans in due time in an onboarding meeting in the new year, as explained in the call email.
 
 ## Activities Updates
 
@@ -110,7 +108,7 @@ We will be discussion 2027 plans in due time in an onboarding meeting in the new
 Final event (lightning talks): December 9th <https://indico.cern.ch/event/1756671/>.
 (Eduardo sent the advertisement to the Forum on behalf of the GSoC admins.)
 
-The meeting was very interested and very well attended as well. Congrats to the organisers, the presenters, and the proactive people making it a lively discussion!
+The meeting was very interesting and very well attended as well. Congrats to the organisers, the presenters, and the proactive people making it a lively discussion!
 
 ### Software Training
 
@@ -121,7 +119,7 @@ The meeting was very interested and very well attended as well. Congrats to the 
 - Papers
     - Collection “[Software Training in High Energy Physics for the AI Era](https://www.frontiersin.org/research-topics/82889/software-training-in-high-energy-physics-for-the-ai-era)” - Frontiers in Big Data:
         - [Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation](https://arxiv.org/abs/2612.14090) - Submitted 
-        - Think Before You Train - Based on the recent [Machine Learning Training](https://indico.cern.ch/event/1706524/). Submitted 
+        - Think Before You Train - Based on the recent [Machine Learning Training](https://indico.cern.ch/event/1706524/) - Submitted
 
 - Next Events
     - Hackathon - Training on Effective AI-Assisted Coding in HEP and NP - January 25
@@ -129,8 +127,6 @@ The meeting was very interested and very well attended as well. Congrats to the 
     - [Agentic AI, Gigantic Aims (LLMs and Agents for HEP and beyond)](https://indico.cern.ch/event/1735622/) - Barcelona, 5-7 April, 2027 - There is a training component and the HSF is co-organizing it.
         - Abstract submission deadline extended: Jan 8
         - We are planning to submit an abstract based on [Developing Baseline Training for Responsible AI-Assisted Coding at the HEP Software Foundation](https://arxiv.org/abs/2612.14090)
-
-
     - We are already planning the next events for next year. If you have ideas and suggestions please let us know. Some ideas we have discussed so far:
         - Scikit-HEP
         - ROOT
