@@ -69,7 +69,7 @@ Next steps:
 - How to distribute from there? Agreed to distribute first to the SG and the Activity Area conveners, also to the Advisory Group and eventually to the HSF Forum, so that the community is reached broadly. We will also discuss the document with CERN management and colleagues involved with the CERN AI strategy.
 
 Discussions:
-- <Worth checking out: https://academy.greensoftware.foundation/course/green-ai-prompting-for-self-and-agents>
+- Worth checking out: <https://academy.greensoftware.foundation/course/green-ai-prompting-for-self-and-agents>
 
  
 ### HSF Seminar Series and Compute Accelerator Forum
