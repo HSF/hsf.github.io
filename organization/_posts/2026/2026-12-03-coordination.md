@@ -17,11 +17,11 @@ Apologies/Contributing: Claire Antel, Alexander Moreno
 - Minutes of Nov. 20th SG meeting are available on the HSF page. [Direct link](https://hepsoftwarefoundation.org/organization/2026/11/20/steering.html).
   - Check there for key comments from the AG to us.
 
-Q: follow-ups from CERN? Ongoing discussion, we will hear back in the New Year. 
+Q: follow-ups from the discussion with CERN management? Ongoing discussion, we will hear back in the New Year.
 
 ### WLCG/HSF workshop 2027
 
-- Pencilled down for Nov. 2027. Call for hosts has been sent out. Decision likely by end of Jan. 2027
+- Pencilled down for Nov. 2027. Call for hosts has been sent out. Decision likely by end of Jan. 2027.
 
 ## 2/6 HSF Affiliated Projects and Software
 
@@ -67,8 +67,8 @@ Do not hesitate to discuss around you to identify relevant projects/libraries th
 ## 3/6 AI in contributions to HSF repositories
 
 We now have a `CONTRIBUTING.md` and `pull-request-template.md` for hsf.github.io:
-- https://github.com/HSF/hsf.github.io/blob/main/CONTRIBUTING.md
-- https://github.com/HSF/hsf.github.io/blob/main/.github/pull_request_template.md
+- <https://github.com/HSF/hsf.github.io/blob/main/CONTRIBUTING.md>
+- <https://github.com/HSF/hsf.github.io/blob/main/.github/pull_request_template.md>
 
 A couple of PRs have gone in, with new pull-request-template - no complaints. 
 
@@ -82,6 +82,7 @@ Progress:
 - draft of how "test guideline" would look like, in Caterina's fork
 
 Q: does the coordination group like this format? If so, Caterina will go ahead with the other guidelines, and we can make a draft PR to the HSF site
+- general feeling that the document is looking great
 
 Ideally aim to finish internal review and publish before Christmas? Then we can distribute to the community and ask to file issues. 
 
@@ -153,7 +154,7 @@ Eduardo has sent the advertisement to the Forum on behalf of the GSoC admins.
 ### Physics Generators
 
 - Work with potential GSoC student (Deep Dhamanwala) ongoing. Large scale sample production was just completed. Hopefully, we can get something out by spring. 
-- Pythia seminar being organised via email
+- Pythia seminar being organised via email.
 
 ### JuliaHEP
 
