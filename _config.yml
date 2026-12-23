@@ -57,6 +57,10 @@ defaults:
       path: "_gsocproposals/2026"
     values:
       year: 2026
+  - scope:
+      path: "_gsocproposals/2027"
+    values:
+      year: 2027
 
 docs:
   url: https://github.com/HSF/documents/blob/master

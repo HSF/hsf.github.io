@@ -21,7 +21,7 @@ Just stripping the newlines out of the description often results in incorrect wh
     {% if project.logo %}
     <td><img src="{{ site.baseurl }}/images/{{ project.logo }}" alt="{{ project.project }}" width="100px"></td>
     {% else %}
-    <td class="text-center" style="vertical-align: middle;">{{ project.project }}</td>
+    <td class="text-center" style="vertical-align: middle;"><img src="{{ site.baseurl }}/images/CERN-EP-SFT-HSF-logo.png" alt="CERN EP-SFT and HSF" width="100px"><br>{{ project.project }}</td>
     {% endif %}
     <td>{{ project_summary }}</td>
     <td><a href="{{ site.baseurl }}/gsoc/projects{{ project.path | remove_first: '_' | remove_first: project_collection | replace: '.md', '.html' }}">List of proposals</a></td>
