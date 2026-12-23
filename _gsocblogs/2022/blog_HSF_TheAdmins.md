@@ -36,7 +36,7 @@ We are still experimenting this year, so there are no formal rules. The idea is 
 **date:** 16.05.2022 _<span style="color:grey"> [Use the date when you wrote the article]</span>_<br/>
 **year:** 2022 _<span style="color:grey"> [Make sure the year is the current one]</span>_<br/>
 **layout:** blog_post<br/>
-**logo:** hsf_logo_angled.png _<span style="color:grey"> [Use the same file name as in _gsocprojects/YEAR/project_yourproject.md]</span>_<br/>
+**logo:** CERN-EP-SFT-HSF-logo.png _<span style="color:grey"> [Use the same file name as in _gsocprojects/YEAR/project_yourproject.md, or this default if your project has no logo]</span>_<br/>
 **intro:** |<br/>
 Short introduction that will appear alongside other blogs. It can match the beginning of the detailed article.<br/>
 `---`<br/>
