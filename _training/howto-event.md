@@ -22,6 +22,8 @@ layout: plain_toc
 
 If you have an inkling that you are keen to do this, go to [our top page]( {{site.baseurl}} / workinggroups/training.html) and ping us or join our weekly meetings. We don't bite, reach out and say _"Hi!"_.
 
+If you have an inkling that you are keen to do this, go to [our top page]({{ site.baseurl }}/activities/training.html) and ping us or join our weekly meetings. We don't bite, reach out and say _"Hi!"_.
+
 <figure class="centered-figure">
 <img src="{{ '/images/training/analysis_preservation_bootcamp_participants.jpg' | relative_url }}">
 <figcaption>Two (enthusiastic) participants attending the Analysis Preservation Bootcamp at CERN in February 2020. Note the two screens at the front and the “non-auditorium” room configuration.
